@@ -615,3 +615,17 @@ section { scroll-margin-top: 80px; }
   .post-cta .btn + .btn { margin: 12px 0 0; }
   .author { align-items: flex-start; }
 }
+
+/* Menú escritorio ajustado para que quepa "Blog" en pantallas medianas */
+@media (min-width: 1181px) and (max-width: 1360px) {
+  .nav__links { gap: 20px; }
+  .nav__links a:not(.btn) { letter-spacing: .14em; }
+  .nav .btn { padding: 12px 20px; }
+  .logo { font-size: 23px; }
+}
+
+/* Foto de cabecera del artículo */
+.post-photo { background: var(--cream); margin: 0; padding: 0 0 20px; }
+.post-photo .container { width: min(1040px, 100% - 48px); }
+.post-photo img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); }
+@media (max-width: 600px) { .post-photo img { aspect-ratio: 4 / 3; } }
