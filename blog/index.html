@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog de branding, fotografía y contenido para hoteles, restaurantes y wellness · Yessica Diaz Studio</title>
+  <meta name="description" content="Guías prácticas de branding, fotografía y contenido visual para hoteles, restaurantes y marcas wellness. Ideas claras para que tu marca se vea como se siente.">
+  <link rel="canonical" href="https://yessicadiazstudio.es/blog/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Blog · Yessica Diaz Studio">
+  <meta property="og:description" content="Guías prácticas de branding, fotografía y contenido visual para hoteles, restaurantes y marcas wellness.">
+  <meta property="og:url" content="https://yessicadiazstudio.es/blog/">
+  <meta property="og:image" content="https://yessicadiazstudio.es/portada.jpg">
+  <link rel="preload" href="/FigoShiftz-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=18">
+</head>
+<body>
+  <header class="nav is-scrolled" id="nav">
+    <div class="container nav__inner">
+      <a href="/" class="logo" aria-label="Yessica Diaz Studio">yessicadiaz.<b>studio</b></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="/#servicios">Servicios</a></li>
+        <li><a href="/#paquetes">Paquetes</a></li>
+        <li><a href="/#proceso">Proceso</a></li>
+        <li><a href="/#sobre-mi">Sobre mí</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/#contacto">Contacto</a></li>
+        <li><a href="https://calendly.com/yessicadiazmoya/reunion" class="btn btn--light" target="_blank" rel="noopener">Agenda una llamada</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="blog-head">
+    <div class="container">
+      <p class="crumbs"><a href="/">Inicio</a><span>/</span>Blog</p>
+      <h1 class="display">Blog: marcas que <em>se sienten</em></h1>
+      <p class="lead">Guías prácticas de branding, fotografía y contenido visual para hoteles, restaurantes y marcas wellness que quieren cuidar cada detalle.</p>
+    </div>
+  </section>
+
+  <section class="blog-list">
+    <div class="container">
+      <div class="post-grid">
+        <a class="post-card" href="/blog/fotografia-para-restaurantes/">
+          <p class="post-card__tag">Fotografía</p>
+          <h2>Fotografía para restaurantes: guía para que tus platos vendan</h2>
+          <p>Qué fotos necesita tu restaurante, cómo conseguir que los platos se vean apetecibles y qué preparar antes de una sesión.</p>
+          <span class="post-card__more">Leer artículo</span>
+        </a>
+      </div>
+
+      <div class="soon">
+        <h2>Próximamente</h2>
+        <ul>
+          <li>Branding para hoteles: qué es y cómo influye en las reservas <span>Branding</span></li>
+          <li>Branding para marcas wellness: cómo transmitir calma y confianza <span>Branding</span></li>
+          <li>Cuánto cuesta una identidad visual para tu negocio <span>Guías</span></li>
+          <li>Qué es un manual de marca y qué debe incluir <span>Branding</span></li>
+          <li>Contenido para redes de un hotel boutique: ideas que funcionan <span>Contenido</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <a href="/" class="logo" aria-label="Yessica Diaz Studio">yessicadiaz.<b>studio</b></a>
+          <p class="footer__tag">Branding, fotografía y contenido visual para hoteles, restaurantes y marcas wellness. España · Perú · Europa.</p>
+        </div>
+        <div>
+          <h4>Navegación</h4>
+          <ul><li><a href="/#servicios">Servicios</a></li><li><a href="/#paquetes">Paquetes</a></li><li><a href="/#proceso">Proceso</a></li><li><a href="/blog/">Blog</a></li><li><a href="/#sobre-mi">Sobre mí</a></li><li><a href="/#contacto">Contacto</a></li></ul>
+        </div>
+        <div>
+          <h4>Sígueme</h4>
+          <ul><li><a href="https://www.instagram.com/yessicadiaz.studio/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://wa.me/34614428749" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="mailto:hola@yessicadiazstudio.es">Email</a></li></ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year"></span> Yessica Diaz Studio</span>
+        <span>Diseñado con cuidado, detalle a detalle.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.getElementById("nav"), toggle = document.getElementById("navToggle");
+    toggle.addEventListener("click", () => {
+      const open = nav.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", open);
+      document.body.style.overflow = open ? "hidden" : "";
+    });
+    document.querySelectorAll("#navLinks a").forEach(a => a.addEventListener("click", () => {
+      nav.classList.remove("is-open"); toggle.setAttribute("aria-expanded", false); document.body.style.overflow = "";
+    }));
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="/analytics.js?v=1"></script>
+</body>
+</html>

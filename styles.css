@@ -558,3 +558,60 @@ section { scroll-margin-top: 80px; }
   .logo { font-size: 21px; }
   .marquee__item { gap: 32px; padding-right: 32px; }
 }
+
+/* ============ BLOG ============ */
+.blog-head { padding: 170px 0 60px; background: var(--cream); }
+.blog-head .display { font-size: clamp(40px, 5.4vw, 72px); margin: 0 0 22px; }
+.blog-head .lead { max-width: 620px; font-family: var(--sans); }
+.crumbs { font-family: var(--serif-text); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--taupe); margin: 0 0 26px; }
+.crumbs a:hover { color: var(--taupe-dark); }
+.crumbs span { margin: 0 8px; }
+
+.blog-list { padding: 20px 0 clamp(80px, 9vw, 120px); background: var(--cream); }
+.post-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 28px; }
+.post-card { display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 34px 32px; transition: transform .3s, box-shadow .3s; }
+.post-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(58,49,42,.10); }
+.post-card__tag { font-family: var(--serif-text); font-size: 12px; letter-spacing: .26em; text-transform: uppercase; color: var(--taupe); margin: 0 0 16px; }
+.post-card h2 { font-family: var(--serif-display); font-weight: 400; font-size: 30px; line-height: 1.12; margin: 0 0 16px; }
+.post-card p { font-family: var(--sans); font-size: 16px; color: var(--taupe-dark); margin: 0 0 24px; flex: 1; }
+.post-card__more { font-family: var(--serif-text); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--taupe-dark); border-bottom: 1px solid currentColor; align-self: flex-start; padding-bottom: 3px; }
+.soon { margin-top: 70px; }
+.soon h2 { font-family: var(--serif-display); font-weight: 400; font-size: 32px; margin: 0 0 22px; }
+.soon ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--line); font-family: var(--sans); }
+.soon li { padding: 16px 0; border-bottom: 1px solid var(--line); color: var(--taupe-dark); display: flex; justify-content: space-between; gap: 20px; }
+.soon li span { font-family: var(--serif-text); font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--taupe); white-space: nowrap; align-self: center; }
+
+.post-head { padding: 170px 0 40px; background: var(--cream); }
+.post-head .container, .post-body .container { width: min(780px, 100% - 48px); }
+.post-head h1 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(36px, 5vw, 62px); line-height: 1.05; margin: 0 0 24px; }
+.post-meta { font-family: var(--serif-text); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--taupe); margin: 0; }
+.post-body { background: var(--cream); padding: 10px 0 clamp(70px, 8vw, 110px); }
+.post-body p, .post-body li { font-family: var(--sans); font-size: 18px; line-height: 1.78; }
+.post-body p { margin: 0 0 22px; }
+.post-body .intro { font-size: 21px; line-height: 1.6; color: var(--taupe-dark); }
+.post-body h2 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.1; margin: 60px 0 20px; }
+.post-body h3 { font-family: var(--serif-text); font-weight: 700; font-size: 17px; letter-spacing: .04em; margin: 32px 0 8px; }
+.post-body ul, .post-body ol { padding-left: 22px; margin: 0 0 24px; }
+.post-body li { margin-bottom: 10px; }
+.post-body a:not(.btn) { color: var(--taupe-dark); border-bottom: 1px solid currentColor; }
+.post-body a:not(.btn):hover { color: var(--espresso); }
+.callout { background: var(--sand); border-left: 3px solid var(--taupe); padding: 22px 26px; margin: 34px 0; border-radius: 0 var(--radius) var(--radius) 0; }
+.callout p { margin: 0; }
+.checklist { list-style: none; padding: 0 !important; }
+.checklist li { position: relative; padding-left: 34px; }
+.checklist li::before { content: ""; position: absolute; left: 0; top: .5em; width: 14px; height: 14px; border: 1px solid var(--taupe); border-radius: 3px; }
+.faq-list h3 { font-family: var(--serif-text); font-weight: 700; font-size: 18px; letter-spacing: 0; margin: 28px 0 8px; }
+.post-cta { background: var(--espresso); color: rgba(255,255,255,.85); border-radius: var(--radius); padding: clamp(32px, 5vw, 56px); margin: 70px 0 40px; text-align: center; }
+.post-cta h2 { font-family: var(--serif-display); font-weight: 400; color: var(--white); font-size: clamp(28px, 3.4vw, 40px); margin: 0 0 16px; }
+.post-cta p { font-family: var(--sans); color: rgba(255,255,255,.78); margin: 0 auto 28px; max-width: 520px; }
+.post-cta .btn + .btn { margin-left: 12px; }
+.author { display: flex; gap: 22px; align-items: center; border-top: 1px solid var(--line); padding-top: 34px; }
+.author img { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: center 20%; flex: none; }
+.author p { margin: 0; font-size: 16px; color: var(--taupe-dark); }
+.author strong { font-family: var(--serif-text); color: var(--espresso); }
+.back-blog { display: inline-block; margin-top: 30px; font-family: var(--serif-text); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--taupe-dark); }
+@media (max-width: 600px) {
+  .blog-head, .post-head { padding-top: 130px; }
+  .post-cta .btn + .btn { margin: 12px 0 0; }
+  .author { align-items: flex-start; }
+}
